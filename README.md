@@ -1,4 +1,4 @@
-# 🧠 mood-service
+# 🧠 Whatsapp-service
 
 > Service responsible for **WhatsApp message delivery management and control**, as well as **database read and write operations**.
 
